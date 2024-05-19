@@ -36,4 +36,4 @@ public class TestFixture : BrowserTest
 }
 ```
 
-#### **In this example all test classes that inherit from this fixture can run simultaneously, but not the children they contain. This means that each children will run sequentially.**
+**In this example all test classes that inherit from this fixture can run simultaneously, but not the children they contain. This means that each children will run sequentially.**
