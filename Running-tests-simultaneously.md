@@ -14,6 +14,9 @@ Nunit has several scopes:
 _This is very helpful in Playwright, because the tests are usually slow due to the fact that they have to load a browser and page._
 
 ```C#
+
+// This is an example of a repository project, you can check the full usage there.
+
 [Parallelizable(ParallelScope.Fixtures)] // Example Attribute
 public class TestFixture : BrowserTest
 {
