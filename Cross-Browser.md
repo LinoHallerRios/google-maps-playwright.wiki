@@ -1,4 +1,4 @@
-Playwright gives us the possibility to run tests on three different browsers; you install them all the first time you set up the project:
+Playwright gives us the possibility to run tests on three different browsers; you install them all the first time you [set up](https://github.com/LinoHallerRios/google-maps-playwright/wiki/Installation#project-setup) the project:
 
 - Chromium
 - Firefox
