@@ -1,5 +1,5 @@
 ## Setup
-If we want to add a code coverage report to our project, we can use the coverlet plugin for C# projects.
+If we want to add a code coverage report to our project, we can use the coverlet plugin for C#.
 
 First we add the packages to our project.
 
