@@ -70,6 +70,26 @@ You will need to create a **GitHub token** for the repository.
 
 ![image](https://github.com/LinoHallerRios/google-maps-playwright/assets/43352884/4f29cad7-e9d0-43a9-b399-717be6f6e77a)
 
+
+## Adding CI status badge
+
+Github Actions already provide for us a CI status badge.
+
+Go to the github actions tab in your repository and select your workflow. 
+
+![image](https://github.com/LinoHallerRios/google-maps-playwright/assets/43352884/2875544d-a8a5-4bf9-a1c7-a05dd8d27727)
+
+
+After that just press the three dots in the right corner and select `Create a status badge`.
+
+![image](https://github.com/LinoHallerRios/google-maps-playwright/assets/43352884/29a39b57-d501-43d9-8bf6-a272f35292c0)
+
+
+Copy the generated url and use it in your README file.
+
+![image](https://github.com/LinoHallerRios/google-maps-playwright/assets/43352884/56c8a038-1c41-4732-ba9a-5f2706ea2de6)
+
+
 ## Cross Browser
 
 [Create different](https://github.com/LinoHallerRios/google-maps-playwright/wiki/Cross-Browser#creating-run-settings) .runsettings files for each browser. Now run them all in your CI for better feedback and consistency.
