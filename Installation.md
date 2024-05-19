@@ -1,10 +1,13 @@
 ### Requirements
+_This guide is for C# and Nunit_
  - .net version
  - Powershell
  - Visual Studio
 
 
 # Installation & Project Setup
+
+
 
 The first whink in order to create a Playwright is to create wit .net a **test project**, 
 we can achieve by creating it with visual studio or using:
