@@ -7,7 +7,7 @@ The NUnit [Parallelizable] attribute allows us to run tests in parallel. You can
 Nunit has several scopes:
 
 - **ParallelScope.None**: Tests run sequentially.
-- **ParallelScope.Self**: The test can run in parallel with other tests with .Self scope.
+- **ParallelScope.Self**: The test can run in parallel with other tests with `Self` scope.
 - **ParallelScope.Children**: All the Child tests of the fixture can run in parallel with each other.
 - **ParallelScope.Fixtures**: Test fixtures can run in parallel with other fixtures.
 
