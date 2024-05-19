@@ -1,12 +1,12 @@
 For this project I added CI using github actions.
 
-The setup is very easy with the github UI. We go to to the Actions tab in our repository and create a new `.yml` for our project.
+The setup is very easy with the GitHub UI. We go to the Actions tab in our repository and create a new .yml file for our project.
 
 
 ![image](https://github.com/LinoHallerRios/google-maps-playwright/assets/43352884/d8a5f4e6-27c8-4827-80be-be1cb4f9169c)
 
-We choose to setup a workflow manually.
-This will create a new configuration file in our repository `.github/workflows/main.yml`
+We choose to set up a workflow manually. 
+This will create a new configuration file in our repository: `.github/workflows/main.yml`.
 
 For running playwright we can use the following configuration:
 
@@ -36,11 +36,11 @@ jobs:
 These are the minimum steps for building and running our Playwright project.
 
 
-> xvfb-run is a extra parameter for ubuntu, this lets us run the tests in headful mode.
+> xvfb-run is an extra parameter for Ubuntu; this lets us run the tests in headful mode.
 
 ## Adding Coverage badge
 
-If we want to a Coverage badge to our README we will first modify our test command in the CI.
+- If we want to add a Coverage badge to our README, we will first modify our test command in the CI:
 
 ```yml
     - name: Run Chromium tests
@@ -59,15 +59,20 @@ Then we use a github actions plugin to generate the badge in a specific branch.
         coverage-file-name: /home/runner/work/google-maps-playwright/google-maps-playwright/coverage.cobertura.xml
 ```
 
-You will need to create a **github token** for the repository.
-> The path for coverage-file-name will be displayed the first time you run the command in the CI in the Run tests step
+You will need to create a **GitHub token** for the repository.
+> The path for `coverage-file-name` will be displayed the first time you run the command in the CI in the Run tests step.
 
 ![image](https://github.com/LinoHallerRios/google-maps-playwright/assets/43352884/0d24f0e8-a6c1-4ee8-900a-697b05f7cba8)
 
+- Lastly, copy the url from the generated `.svg` in your specified branch. Then use this url in your README file.
+
+`![Coverage](https://github.com/LinoHallerRios/google-maps-playwright/blob/badges/.badges/master/coverage.svg)`
+
+![image](https://github.com/LinoHallerRios/google-maps-playwright/assets/43352884/4f29cad7-e9d0-43a9-b399-717be6f6e77a)
 
 ## Cross Browser
 
-We already created different `.runsettings` files for each browser. Now we can run them all in our CI for better feedback and consistency.
+[Create different](https://github.com/LinoHallerRios/google-maps-playwright/wiki/Cross-Browser#creating-run-settings) .runsettings files for each browser. Now run them all in your CI for better feedback and consistency.
 
 Add a new step for each browser:
 
