@@ -22,16 +22,15 @@ public class TestFixture : BrowserTest
     protected async Task<IPage> LoadGoogleMapsPageIn(Geolocation place)
     {
         var context = await Browser.NewContextAsync();
+        var page = await context.NewPageAsync();
+
+        await page.GotoAsync(GoogleMaps);
+
+        await Expect(page).ToHaveTitleAsync(new Regex("Google Maps"));
         
-        var Map = await context.NewPageAsync();
+        await page.NavigateTo(place);
 
-        await Map.GotoAsync(GoogleMaps);
-
-        await Expect(Map).ToHaveTitleAsync(new Regex("Google Maps"));
-        
-        await Map.NavigateTo(place);
-
-        return Map;
+        return page;
     }
 }
 ```
