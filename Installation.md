@@ -5,8 +5,7 @@ _This guide is for C# and Nunit_
  - Visual Studio
 
 
-# Installation & Project Setup
-
+# Project Setup
 
 
 The first whink in order to create a Playwright is to create wit .net a **test project**, 
