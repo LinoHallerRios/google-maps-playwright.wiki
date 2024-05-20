@@ -15,7 +15,7 @@ _This is very helpful in Playwright, because the tests are usually slow due to t
 
 ```C#
 
-// This is an example of a repository project, you can check the full usage there.
+// This is an example of the repository project, you can check the full usage there.
 
 [Parallelizable(ParallelScope.Fixtures)] // Example Attribute
 public class TestFixture : BrowserTest
